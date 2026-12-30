@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">Blood Donation System</string>
+    <string name="tagline">Donate Blood, Save Lives</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone">Phone Number</string>
+    <string name="show_password">Show Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="no_account">Don\'t have an account? Register</string>
+    <string name="have_account">Already have an account? Login</string>
+    <string name="gender">Gender</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="agree_terms">I agree to Terms and Conditions</string>
+    <string name="send_link">Send Reset Link</string>
+    <string name="new_password">New Password</string>
+    <string name="reset_password">Reset Password</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="donate_blood">Donate Blood</string>
+    <string name="request_blood">Request Blood</string>
+    <string name="find_donors">Find Donors</string>
+    <string name="blood_banks">Blood Banks</string>
+    <string name="emergency">Emergency</string>
+    <string name="profile">Profile</string>
+    <string name="notifications">Notifications</string>
+    <string name="logout">Logout</string>
+
+    <string-array name="blood_groups">
+        <item>Select Blood Group</item>
+        <item>A+</item>
+        <item>A-</item>
+        <item>B+</item>
+        <item>B-</item>
+        <item>AB+</item>
+        <item>AB-</item>
+        <item>O+</item>
+        <item>O-</item>
+    </string-array>
+</resources>
